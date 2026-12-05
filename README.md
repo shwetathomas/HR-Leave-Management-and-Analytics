@@ -41,6 +41,31 @@ This project demonstrates how employees can submit leave requests, how managers 
 
 The portfolio Power BI report uses a fictional sample dataset.
 
+## Technical Implementation
+
+### Power BI – DAX
+Implemented measures for:
+- Total, Pending, Approved and Rejected Leave Requests
+- Total Leave Days and Average Leave Duration
+- Approved and Pending Leave Days
+- Approval Rate using DIVIDE()
+
+### Power Query
+- Cleaned and transformed leave request data.
+- Assigned appropriate data types.
+- Created a calculated LeaveDuration column using start and end dates, including both dates.
+
+### Power Apps
+- Used Power Fx formulas for form validation and data submission.
+- Implemented automatic employee email population.
+- Filtered leave history based on the signed-in employee.
+- Built dashboard KPI cards and recent request views.
+
+### Power Automate
+- Configured an automated approval workflow.
+- Used approval outcomes to update SharePoint request statuses.
+- Tested both approval and rejection scenarios.
+
 ## Project Structure
 
 - `01-SharePoint` – SharePoint screenshots
