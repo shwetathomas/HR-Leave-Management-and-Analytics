@@ -7,10 +7,10 @@ This project demonstrates how employees can submit leave requests, how managers 
 ## Power BI Dashboard Preview
 
 ### HR Leave Analytics Dashboard
-![HR Leave Analytics Dashboard](04-PowerBI/01-HR-Analytics-Dashboard.png)
+![HR Leave Analytics Dashboard](./04-PowerBI/01-HR-Analytics-Dashboard.png)
 
 ### Leave Request Details
-![Leave Request Details](04-PowerBI/02-Leave-Request-Details.png)
+![Leave Request Details](./04-PowerBI/02-Leave-Request-Details.png)
 
 ## Technologies Used
 
